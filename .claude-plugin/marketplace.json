@@ -10,7 +10,7 @@
     {
       "name": "everyday",
       "source": "./plugins/everyday",
-      "description": "Everyday skills: email-reply (draft replies to pasted emails)",
+      "description": "Everyday skills: email-reply, cleanup-branch, feature-new, git-workflow, open-bug, test-case",
       "version": "0.1.0"
     }
   ]
