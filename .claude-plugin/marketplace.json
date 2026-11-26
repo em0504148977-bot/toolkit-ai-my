@@ -1,0 +1,17 @@
+{
+  "name": "my-ai-toolkit",
+  "owner": {
+    "name": "my-ai-toolkit owner"
+  },
+  "metadata": {
+    "description": "Personal Claude Code plugin marketplace"
+  },
+  "plugins": [
+    {
+      "name": "everyday",
+      "source": "./plugins/everyday",
+      "description": "Everyday skills: email-reply (draft replies to pasted emails)",
+      "version": "0.1.0"
+    }
+  ]
+}
